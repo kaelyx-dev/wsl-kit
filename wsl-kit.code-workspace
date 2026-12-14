@@ -1,0 +1,12 @@
+{
+    "folders": [
+        {
+            "name": "Aliases",
+            "path": "aliases"
+        },
+        {
+            "name": "Functions",
+            "path": "functions"
+        }
+    ]
+}
